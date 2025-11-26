@@ -1,0 +1,532 @@
+* {}
+
+body {
+    font-size: 16px;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+}
+
+header {
+    width: 100%;
+    height: 120px;
+    display: flex;
+    align-items: center;
+    background-color: rgb(255, 255, 255);
+
+}
+
+header a {
+    text-decoration: none;
+    margin-left: 50px;
+}
+
+header a img {
+    width: 300px;
+    height: 70px;
+}
+
+.hotline {
+    margin-left: auto;
+    font-size: 20px;
+    font-weight: bold;
+    margin-right: 60px;
+}
+
+main {
+    width: 100%;
+    background-color: rgb(237, 236, 236);
+    display: block;
+    height: max-content;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    margin: 20px;
+    padding-bottom: 20px;
+
+}
+
+.auth {
+    display: flex;
+    width: 100%;
+    padding-top: 30px;
+
+}
+
+.auth-content {
+    margin-left: auto;
+    margin-right: 100px;
+
+}
+
+.auth a {
+    border: none;
+    background: none;
+    font-size: 16px;
+    text-decoration: none;
+
+}
+
+.login {
+    color: #0954a1;
+}
+
+.signup {
+    color: #000000;
+}
+
+.intro {
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.intro h1 {
+    color: #0954a1;
+    font-weight: bold;
+
+}
+
+.intro h2 {
+    color: black;
+    font-weight: normal;
+    font-size: 18px;
+}
+
+.features {
+    display: flex;
+    padding-top: 20px;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+
+#btnDatLich,
+#btnHoSo {
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease;
+    margin-left: 50px;
+    text-decoration: none;
+    color: #000;
+}
+
+.feature-box {
+    width: 300px;
+    height: 100px;
+    display: flex;
+    background-color: white;
+    padding: 10px;
+    align-items: center;
+    justify-content: center;
+
+}
+
+#btnDatLich:hover,
+#btnHoSo:hover {
+    transform: scale(1.1);
+}
+
+.feature-box img {
+    width: 70px;
+    height: 90px;
+}
+
+.feature-box h3 {
+    font-weight: bold;
+    text-align: center;
+}
+
+.illustration img {
+    width: 300px;
+    height: 200px;
+    margin-left: 50px;
+
+}
+
+footer {
+    width: 100%;
+    height: max-content;
+    background-color: #363946;
+    display: flex;
+    align-items: center;
+    color: white;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.logo img {
+    width: 300px;
+    height: 70px;
+}
+
+.location {
+    margin-left: 50px;
+    width: fit-content;
+    display: inline-block;
+    line-height: 10px;
+}
+
+.location-content {
+    display: flex;
+    align-items: center;
+}
+
+.location-content p {
+    color: rgb(203, 201, 201);
+}
+
+.location-content i {
+    margin-right: 5px;
+}
+
+.location-content span {
+    color: white;
+}
+
+/* Nút chatbot */
+#chatBtn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    height: 60px;
+    cursor: pointer;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+    transition: width 0.3s ease, padding 0.3s ease;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    /* mặc định tròn */
+    padding: 0;
+}
+
+#chatBtn img {
+    width: 50px;
+    height: 50px;
+    border-radius: 30px;
+}
+
+#chatBtn span {
+    white-space: nowrap;
+    opacity: 0;
+    margin-left: 8px;
+    transition: opacity 0.3s ease;
+    display: none;
+    font-weight: bold;
+}
+
+#chatBtn:hover {
+    width: 180px;
+    /* kéo dài */
+    justify-content: flex-start;
+    padding: 0 15px;
+    display: flex;
+    color: white;
+}
+
+#chatBtn:hover span {
+    display: flex;
+    color: white;
+}
+
+#chatBtn:hover span {
+    opacity: 1;
+    /* hiện chữ */
+}
+
+/* Chat window */
+#chatWindow {
+    position: fixed;
+    bottom: 100px;
+    right: 30px;
+    width: 320px;
+    height: 420px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.3);
+    display: none;
+    flex-direction: column;
+    overflow: hidden;
+    z-index: 999;
+}
+
+.chat-header {
+    background: #007bff;
+    color: white;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+    display: flex;
+}
+
+.chat-header span {
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.chat-header img {
+    width: 30px;
+    height: 30px;
+    border-radius: 30px;
+}
+
+.chat-body {
+    flex: 1;
+    padding: 10px;
+    overflow-y: auto;
+    background: #f5f5f5;
+}
+
+.chat-input {
+    display: flex;
+    border-top: 1px solid #ddd;
+}
+
+.chat-input input {
+    flex: 1;
+    border: none;
+    padding: 10px;
+    outline: none;
+}
+
+.chat-input button {
+    border: none;
+    background: #007bff;
+    color: white;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+.chat-message {
+    margin: 5px 0;
+    padding: 8px 12px;
+    border-radius: 15px;
+    max-width: 70%;
+}
+
+.chat-message.user {
+    background: #007bff;
+    color: #fff;
+    float: right;
+    clear: both;
+}
+
+.chat-message.bot {
+    background: #e5e5ea;
+    color: #000;
+    float: left;
+    clear: both;
+}
+
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: #fff;
+    padding: 20px 30px;
+    border-radius: 8px;
+    width: 350px;
+    position: relative;
+    animation: fadeIn 0.3s;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.close {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 10px;
+    background: #0066cc;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.switch {
+    margin-top: 10px;
+    text-align: center;
+    font-size: 14px;
+    display: flex;
+    justify-content: center;
+}
+
+.switch a {
+    color: #0066cc;
+    cursor: pointer;
+    border: none;
+}
+
+/* Giữ nguyên form đẹp như cũ, chỉ bổ sung style cho select & date */
+.form-group select,
+.form-group input[type="date"] {
+    width: 100%;
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    background-color: white;
+    color: #333;
+}
+
+.form-group select:focus,
+.form-group input[type="date"]:focus {
+    border-color: #0066cc;
+    outline: none;
+    box-shadow: 0 0 3px rgba(0, 102, 204, 0.3);
+}
+
+.btn-forgotpass{
+    text-decoration: none;
+    display: flex;
+    float: right;
+}
+.btn-forgotpass:hover{
+    color: #000;
+}
+.formPassword button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.formPassword button:hover {
+    background-color: #0056b3;
+}
+
+/* form chính */
+.formPassword .overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    visibility: hidden;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.formPassword .overlay.active {
+    visibility: visible;
+    opacity: 1;
+}
+
+.formPassword .container {
+    background: #fff;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    width: 360px;
+    text-align: center;
+    position: relative;
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        transform: scale(0.9);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.formPassword .close-btn {
+    position: absolute;
+    right: 15px;
+    top: 10px;
+    font-size: 20px;
+    color: #666;
+    cursor: pointer;
+}
+
+.formPassword input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.formPassword .hidden {
+    display: none;
+}
+
+.formPassword .error {
+    color: red;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+.formPassword .success {
+    color: green;
+    font-size: 14px;
+    margin-top: 8px;
+}
